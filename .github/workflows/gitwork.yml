@@ -1,0 +1,11 @@
+name: initial git workflow
+on: push
+
+jobs:
+  print: 
+    runs-on: ubuntu
+
+  steps:
+  - name: Print hello world in console
+    run: echo "this is from the github workflow"
+  
